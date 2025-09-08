@@ -1,2 +1,2 @@
-# spring-boot-virtual-thread
-spring-boot-virtual-thread
+# spring-boot-virtual-threads
+spring-boot-virtual-threads
